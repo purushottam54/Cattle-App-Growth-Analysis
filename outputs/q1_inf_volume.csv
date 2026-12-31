@@ -1,0 +1,5 @@
+period,channel_group,signups_per_wk,paid_7d_per_wk,conv_7d_pct
+Baseline (Sep 14-Oct 11),influencer,423.5,3.0,0.71
+Baseline (Sep 14-Oct 11),non_influencer,4190.3,299.0,7.14
+Recent (Nov 9-Nov 29),influencer,3277.7,30.7,0.94
+Recent (Nov 9-Nov 29),non_influencer,4211.0,245.0,5.82

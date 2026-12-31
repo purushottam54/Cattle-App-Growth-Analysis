@@ -1,0 +1,7 @@
+campaign_id,extra_budget_inr,share_pct,pre_bug_cac_30d,paid_cautious,paid_optimistic
+M_BUYER,110000,36.7,202.66,362.0,452.0
+G_UAC_2,90000,30.0,202.34,297.0,371.0
+G_UAC_1,50000,16.7,217.98,153.0,191.0
+M_SELLER,25000,8.3,230.31,72.0,90.0
+TEST_BUDGET,15000,5.0,,0.0,25.0
+REF_IN_APP,10000,3.3,83.37,80.0,100.0

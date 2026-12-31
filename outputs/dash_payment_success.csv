@@ -1,0 +1,7 @@
+ram_tier,ram_label,v61_success_pct,v62_success_pct,v61_attempts,v62_attempts
+low,"low
+(n=492 / 1544)",78.5,29.6,492,1544
+mid,"mid
+(n=380 / 1081)",74.2,74.2,380,1081
+high,"high
+(n=173 / 494)",66.5,75.5,173,494

@@ -1,0 +1,4 @@
+signup_week,week_label,signups,signups_with_full_7d,partial_conv_7d_pct,note
+2026-09-07,07 Sep,2749,2749,6.88,Partial start (Thu 10 Sep - Sun 13 Sep)
+2026-11-30,30 Nov,7560,3123,4.32,"Incomplete 7d (only 3,123 of 7,560 aged >= 7d)"
+2026-12-07,07 Dec,3220,0,,Incomplete week & < 7d old (Mon 7 Dec - Wed 9 Dec)

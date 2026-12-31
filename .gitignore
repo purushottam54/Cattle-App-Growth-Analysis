@@ -1,0 +1,17 @@
+# Temp / Office lock files
+~$*
+*.tmp
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local DuckDB scratch files
+*.duckdb
+*.duckdb.wal
+
+# OS clutter
+.DS_Store
+Thumbs.db

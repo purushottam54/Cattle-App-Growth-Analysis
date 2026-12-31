@@ -1,0 +1,8 @@
+channel,campaign_id,spend_30d,signups_30d,paid_30d,cac_30d,net_rev_per_rupee_30d
+referral,REF_IN_APP,45522,2821,546,83.37,5.3
+meta,M_BUYER,132745,6398,655,202.66,2.28
+google,G_UAC_2,137993,5103,682,202.34,2.24
+google,G_UAC_1,160870,5192,738,217.98,2.1
+meta,M_SELLER,158452,6283,688,230.31,1.92
+influencer,INF_REELS,72609,8106,143,507.75,0.91
+organic,organic,0,10890,1569,,

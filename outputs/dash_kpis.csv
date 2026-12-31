@@ -1,0 +1,5 @@
+kpi,latest_period,latest_val,prev_wk_val,vs_prev_wk,baseline_val,vs_baseline,unit
+Signups,Nov 23-29 (7d cohort),7490.0,7603.0,-113.0,4614.0,2876.0,count
+7-day Conversion (%),Nov 23-29 (7d cohort),3.6,3.74,-0.14,6.55,-2.95,pct
+7-day Paid Users,Nov 23-29 (7d cohort),270.0,284.0,-14.0,302.0,-32.0,count
+7-day Net Revenue (₹),Nov 23-29 (7d cohort),141792.0,144027.0,-2235.0,144065.0,-2273.0,inr
