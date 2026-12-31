@@ -196,5 +196,5 @@ After running `python run.py`, confirm these core figures appear in the output:
 ---
 
 <p align="center">
-  <sub><b>Data up to 9 Dec 2026 (India time)  •  Fictional dataset  •  Honest AI usage documented in <a href="notes_fixed.pdf">notes_fixed.pdf</a></b></sub>
+ 
 </p>
